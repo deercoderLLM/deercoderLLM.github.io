@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Page</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 640px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+      line-height: 1.6;
+      color: #1a1a1a;
+    }
+    h1 { color: #2563eb; }
+    button {
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      background: #2563eb;
+      color: #fff;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    #output { margin-top: 1rem; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Test Page</h1>
+  <p>This is a test HTML page for deercoderLLM.github.io.</p>
+  <button id="clickBtn">Click me</button>
+  <p id="output"></p>
+
+  <script>
+    let count = 0;
+    document.getElementById('clickBtn').addEventListener('click', () => {
+      count++;
+      document.getElementById('output').textContent = `Clicked ${count} time${count === 1 ? '' : 's'}`;
+    });
+  </script>
+</body>
+</html>
